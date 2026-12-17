@@ -1,9 +1,0 @@
-__pycache__/
-results/
-saved_model/
-saved_objects/
-data/
-.DS_Store
-.idea/
-.gemini/
-*.pkl
